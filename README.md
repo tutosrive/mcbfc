@@ -17,7 +17,7 @@ It's so simple because is a test ... Anyway, with this you can:
 
 <image height="200" src="./githubAssets/p1.png"/>
 <image height="200" src="./githubAssets/p2.png"/>
-[Video testing](./githubAssets/p3.mp4)
+[Video testing](https://raw.githubusercontent.com/tutosrive/mcbfc/master/githubAssets/p3.mp4)
 
 ## How run?
 
