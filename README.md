@@ -15,9 +15,9 @@ It's so simple because is a test ... Anyway, with this you can:
 
 ## Previews
 
-<image src="./githubAssets/p1.png"/>
-<image src="./githubAssets/p2.png"/>
-<video src="./githubAssets/p3.mp4" width="100%" controls muted></video>
+<image height="200" src="./githubAssets/p1.png"/>
+<image height="200" src="./githubAssets/p2.png"/>
+[Video testing](./githubAssets/p3.mp4)
 
 ## How run?
 
@@ -45,4 +45,5 @@ cd mcbfc
 ## License
 
 Licensed under the [GNU General Public License v3.0](./LICENSE) license.
-_@tutosrive_
+
+_[@tutosrive](https://github.com/tutosrive)_
