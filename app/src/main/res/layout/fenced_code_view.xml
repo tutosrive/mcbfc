@@ -16,11 +16,8 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="@color/material_dynamic_neutral_variant10"
     android:clipChildren="false"
     android:clipToPadding="false"
-    android:paddingLeft="16dip"
-    android:paddingRight="16dip"
     android:scrollbarStyle="outsideInset">
 
     <ImageButton
@@ -35,20 +32,23 @@
     <HorizontalScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:elevation="8dp">
+        android:scrollbarSize="0dp">
 
         <TextView
             android:id="@+id/command"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_gravity="center_vertical"
+            android:breakStrategy="simple"
             android:elevation="-1dp"
+            android:isScrollContainer="false"
+            android:overScrollMode="always"
             android:paddingStart="10dp"
             android:paddingTop="10dp"
             android:paddingEnd="70dp"
             android:paddingBottom="10dp"
-            android:text="10dp10dp10dp10dp10dp10dp10dp10dp10dp10dp10dp10dp10dp10dp"
-            android:textColor="@color/design_default_color_secondary" />
+            android:text="git remote add origin https://github.com/tutosrive/mcbfc.gitgit remote add origin https://github.com/tutosrive/mcbfc.git git remote add origin https://github.com/tutosrive/mcbfc.git git remote add origin https://github.com/tutosrive/mcbfc.git"
+            android:textColor="@color/white" />
     </HorizontalScrollView>
 
 </FrameLayout>
